@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="420" viewBox="0 0 1500 420" role="img" aria-labelledby="title desc">
+  <title id="title">Garvit Khandelwal — Developer Portfolio</title>
+  <desc id="desc">A soft atmospheric cloudscape in powder blue, lavender and mint, with Garvit's developer identity.</desc>
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f8ff"/>
+      <stop offset=".52" stop-color="#eaf0ff"/>
+      <stop offset="1" stop-color="#f5f7ff"/>
+    </linearGradient>
+    <radialGradient id="cloudA">
+      <stop offset="0" stop-color="#a8c8ff" stop-opacity=".78"/>
+      <stop offset=".58" stop-color="#b8c7ff" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#c9d6ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cloudB">
+      <stop offset="0" stop-color="#c8b7ff" stop-opacity=".68"/>
+      <stop offset=".62" stop-color="#d8caff" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#e2d8ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cloudC">
+      <stop offset="0" stop-color="#a8e6dc" stop-opacity=".58"/>
+      <stop offset=".60" stop-color="#c3eee8" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#dff7f2" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blurCloud" x="-40%" y="-50%" width="180%" height="200%">
+      <feGaussianBlur stdDeviation="34"/>
+    </filter>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#18243d"/>
+      <stop offset="1" stop-color="#33466a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="420" rx="28" fill="url(#base)"/>
+  <g filter="url(#blurCloud)">
+    <ellipse cx="250" cy="80" rx="300" ry="150" fill="url(#cloudA)"/>
+    <ellipse cx="670" cy="330" rx="370" ry="160" fill="url(#cloudB)"/>
+    <ellipse cx="1160" cy="95" rx="360" ry="180" fill="url(#cloudC)"/>
+    <ellipse cx="1390" cy="340" rx="260" ry="150" fill="url(#cloudB)"/>
+    <ellipse cx="880" cy="80" rx="250" ry="120" fill="url(#cloudA)"/>
+  </g>
+  <path d="M0 310 C210 260 330 350 520 315 S850 255 1030 305 S1320 345 1500 280" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M0 340 C210 292 360 382 560 340 S860 300 1050 338 S1320 380 1500 325" fill="none" stroke="#ffffff" stroke-opacity=".38" stroke-width="1.5"/>
+  <g opacity=".62" fill="#ffffff">
+    <circle cx="124" cy="92" r="2"/><circle cx="136" cy="92" r="2"/><circle cx="148" cy="92" r="2"/>
+    <circle cx="1370" cy="106" r="2"/><circle cx="1382" cy="106" r="2"/><circle cx="1394" cy="106" r="2"/>
+  </g>
+  <g transform="translate(94 108)">
+    <text x="0" y="0" fill="#536783" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="4">PERSONAL DEVELOPER SPACE</text>
+    <text x="-2" y="94" fill="url(#ink)" font-family="Inter Tight, Inter, Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-2">GARVIT KHANDELWAL</text>
+    <text x="2" y="142" fill="#52627c" font-family="Source Serif 4, Georgia, serif" font-size="27">Building practical software at the intersection of AI and the web.</text>
+    <g transform="translate(2 190)">
+      <rect width="170" height="34" rx="17" fill="#ffffff" fill-opacity=".70" stroke="#ffffff"/>
+      <text x="85" y="22" text-anchor="middle" fill="#344663" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1">AI / ML</text>
+      <rect x="184" width="170" height="34" rx="17" fill="#ffffff" fill-opacity=".70" stroke="#ffffff"/>
+      <text x="269" y="22" text-anchor="middle" fill="#344663" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1">DEVELOPER TOOLS</text>
+      <rect x="368" width="170" height="34" rx="17" fill="#ffffff" fill-opacity=".70" stroke="#ffffff"/>
+      <text x="453" y="22" text-anchor="middle" fill="#344663" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1">FULL-STACK</text>
+    </g>
+  </g>
+  <g transform="translate(1120 142)" opacity=".82">
+    <rect x="0" y="0" width="14" height="14" rx="2" fill="#d5f5e3"/>
+    <rect x="21" y="0" width="14" height="14" rx="2" fill="#a8eac6"/>
+    <rect x="42" y="0" width="14" height="14" rx="2" fill="#72d9a1"/>
+    <rect x="63" y="0" width="14" height="14" rx="2" fill="#39bd79"/>
+    <rect x="84" y="0" width="14" height="14" rx="2" fill="#16834e"/>
+    <rect x="0" y="21" width="14" height="14" rx="2" fill="#bdeed1"/>
+    <rect x="21" y="21" width="14" height="14" rx="2" fill="#e0f7e9"/>
+    <rect x="42" y="21" width="14" height="14" rx="2" fill="#90e2b4"/>
+    <rect x="63" y="21" width="14" height="14" rx="2" fill="#c6f1d7"/>
+    <rect x="84" y="21" width="14" height="14" rx="2" fill="#53cb8b"/>
+    <rect x="0" y="42" width="14" height="14" rx="2" fill="#83dfa9"/>
+    <rect x="21" y="42" width="14" height="14" rx="2" fill="#42c783"/>
+    <rect x="42" y="42" width="14" height="14" rx="2" fill="#dff7e8"/>
+    <rect x="63" y="42" width="14" height="14" rx="2" fill="#93e4b5"/>
+    <rect x="84" y="42" width="14" height="14" rx="2" fill="#2eaa6d"/>
+  </g>
+  <text x="1390" y="385" text-anchor="end" fill="#6b7890" font-family="Inter, Arial, sans-serif" font-size="12" letter-spacing="2">GARVIT.EXE</text>
+</svg>
