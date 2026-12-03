@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Garvit Khandelwal — Developer &amp; AI Enthusiast</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;family=Source+Serif+4:ital,wght@0,400;0,500;1,400;1,500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-low": "#f2f3ff",
+            "secondary-fixed": "#e4e0f5",
+            "on-primary": "#ffffff",
+            "surface-variant": "#dae2fd",
+            "surface-container": "#eaedff",
+            "surface-tint": "#006e2d",
+            "surface": "#faf8ff",
+            "error": "#ba1a1a",
+            "primary": "#006b2c",
+            "on-secondary-fixed-variant": "#464555",
+            "outline-variant": "#bdcaba",
+            "error-container": "#ffdad6",
+            "on-error-container": "#93000a",
+            "surface-container-high": "#e2e7ff",
+            "secondary-fixed-dim": "#c7c4d8",
+            "tertiary-fixed-dim": "#bfc8ce",
+            "secondary": "#5e5c6e",
+            "on-tertiary-fixed": "#151d22",
+            "inverse-on-surface": "#eef0ff",
+            "on-primary-fixed": "#002109",
+            "on-primary-fixed-variant": "#005320",
+            "on-tertiary-fixed-variant": "#40484d",
+            "on-primary-container": "#f7fff2",
+            "primary-container": "#00873a",
+            "on-surface": "#131b2e",
+            "on-secondary-fixed": "#1b1a29",
+            "primary-fixed-dim": "#62df7d",
+            "on-tertiary-container": "#fbfcff",
+            "on-secondary-container": "#646274",
+            "surface-dim": "#d2d9f4",
+            "inverse-primary": "#62df7d",
+            "surface-container-highest": "#dae2fd",
+            "tertiary-container": "#6d767c",
+            "on-background": "#131b2e",
+            "secondary-container": "#e4e0f5",
+            "tertiary-fixed": "#dbe3ea",
+            "tertiary": "#555d63",
+            "on-error": "#ffffff",
+            "background": "#faf8ff",
+            "on-tertiary": "#ffffff",
+            "on-surface-variant": "#3e4a3d",
+            "surface-container-lowest": "#ffffff",
+            "on-secondary": "#ffffff",
+            "primary-fixed": "#7ffc97",
+            "surface-bright": "#faf8ff",
+            "outline": "#6e7b6c",
+            "inverse-surface": "#283044"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "space-xl": "4rem",
+            "space-md": "1rem",
+            "margin": "2rem",
+            "space-lg": "2rem",
+            "gutter": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-md": [
+              "Inter Tight"
+            ],
+            "label-lg": [
+              "Inter"
+            ],
+            "headline-sm": [
+              "Inter Tight"
+            ],
+            "headline-lg-mobile": [
+              "Inter Tight"
+            ],
+            "label-sm": [
+              "Inter"
+            ],
+            "body-md": [
+              "\"Source Serif 4\""
+            ],
+            "body-sm": [
+              "\"Source Serif 4\""
+            ],
+            "label-md": [
+              "Inter"
+            ],
+            "display-lg": [
+              "Inter Tight"
+            ],
+            "headline-lg": [
+              "Inter Tight"
+            ],
+            "body-lg": [
+              "\"Source Serif 4\""
+            ],
+            "display-lg-mobile": [
+              "Inter Tight"
+            ]
+          },
+          "fontSize": {
+            "headline-md": [
+              "28px",
+              {
+                "lineHeight": "34px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "500"
+              }
+            ],
+            "label-lg": [
+              "14px",
+              {
+                "lineHeight": "20px",
+                "letterSpacing": "0em",
+                "fontWeight": "500"
+              }
+            ],
+            "headline-sm": [
+              "20px",
+              {
+                "lineHeight": "26px",
+                "letterSpacing": "-0.015em",
+                "fontWeight": "500"
+              }
+            ],
+            "headline-lg-mobile": [
+              "28px",
+              {
+                "lineHeight": "32px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "500"
+              }
+            ],
+            "label-sm": [
+              "11px",
+              {
+                "lineHeight": "14px",
+                "letterSpacing": "0.04em",
+                "fontWeight": "500"
+              }
+            ],
+            "body-md": [
+              "16px",
+              {
+                "lineHeight": "26px",
+                "letterSpacing": "0em",
+                "fontWeight": "400"
+              }
+            ],
+            "body-sm": [
+              "14px",
+              {
+                "lineHeight": "22px",
+                "letterSpacing": "0em",
+                "fontWeight": "400"
+              }
+            ],
+            "label-md": [
+              "12px",
+              {
+                "lineHeight": "16px",
+                "letterSpacing": "0.02em",
+                "fontWeight": "500"
+              }
+            ],
+            "display-lg": [
+              "56px",
+              {
+                "lineHeight": "60px",
+                "letterSpacing": "-0.03em",
+                "fontWeight": "500"
+              }
+            ],
+            "headline-lg": [
+              "40px",
+              {
+                "lineHeight": "44px",
+                "letterSpacing": "-0.025em",
+                "fontWeight": "500"
+              }
+            ],
+            "body-lg": [
+              "19px",
+              {
+                "lineHeight": "30px",
+                "letterSpacing": "0em",
+                "fontWeight": "400"
+              }
+            ],
+            "display-lg-mobile": [
+              "36px",
+              {
+                "lineHeight": "40px",
+                "letterSpacing": "-0.025em",
+                "fontWeight": "500"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed relative min-h-screen overflow-x-hidden">
+<!-- Atmospheric Cloud Background Layer -->
+<div class="fixed inset-0 z-0 pointer-events-none">
+<img alt="Serene atmospheric sky with soft clouds" class="w-full h-full object-cover object-center opacity-85" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5V2WoBtFCZ-Jxqkky4JW4poWiGuG5sAkNNUueLld3kEiPXECzSiHj-yOrw-2T_767etufP2egF2rDOWvKP7nshR5aBSKnTZgxKHUBrfhTKGHVT5hegSJH-dtG28o2Jf5MZlWCMDwWU3c8XMlJwYaneWzKbCqEXisGCBANPEMCwbX3NGCzKGSnDAFFIYwYqhPW8ULbO3OCztzDt7ZZbwC-CH7OR_pBGIRO2UNIVL60"/>
+<div class="absolute inset-0 bg-gradient-to-b from-surface/75 via-surface/55 to-surface/90"></div>
+</div>
+<!-- Living Contributions Interactive Canvas -->
+<canvas class="fixed inset-0 w-full h-full pointer-events-none" id="living-contributions" style="z-index: 1;"></canvas>
+<!-- Main Foreground Content Wrapper -->
+<div class="relative z-10 flex flex-col min-h-screen">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-30 w-full bg-surface/85 backdrop-blur-md border-b border-outline-variant">
+<nav class="flex justify-between items-center w-full max-w-7xl mx-auto px-6 md:px-8 py-4">
+<a class="text-headline-sm font-headline-sm font-bold text-on-surface tracking-tight active:scale-[0.98] transition-all duration-200" href="#">GK</a>
+<div class="flex items-center gap-6 md:gap-8">
+<a class="nav-link text-label-lg font-label-lg text-primary border-b-2 border-primary pb-1 hover:text-on-surface transition-colors duration-200 active:scale-[0.98]" href="#projects">Projects</a>
+<a class="nav-link text-label-lg font-label-lg text-on-surface-variant pb-1 hover:text-on-surface transition-colors duration-200 active:scale-[0.98]" href="#research">Research &amp; Ideas</a>
+<a class="nav-link text-label-lg font-label-lg text-on-surface-variant pb-1 hover:text-on-surface transition-colors duration-200 active:scale-[0.98]" href="#about">About</a>
+<a class="nav-link text-label-lg font-label-lg text-on-surface-variant pb-1 hover:text-on-surface transition-colors duration-200 active:scale-[0.98]" href="#connect">Connect</a>
+</div>
+</nav>
+</header>
+<main class="flex-1 w-full max-w-7xl mx-auto px-6 md:px-8">
+<!-- Hero Section -->
+<section class="pt-20 pb-24 md:pt-28 md:pb-36 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<div class="lg:col-span-7 space-y-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-lowest/80 border border-outline-variant/60">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span class="text-label-sm font-label-sm text-on-surface-variant tracking-wider">GARVIT KHANDELWAL</span>
+</div>
+<h1 class="text-display-lg-mobile md:text-display-lg font-display-lg-mobile md:font-display-lg text-on-surface">
+            Computer Science Student | Developer | AI Enthusiast
+          </h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl">
+            I build intelligent software, explore emerging technologies, and turn interesting ideas into practical products.
+          </p>
+<div class="pt-4 flex flex-wrap items-center gap-4">
+<a class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-on-surface text-surface text-label-lg font-label-lg hover:bg-primary transition-colors duration-200 active:scale-[0.98]" href="#projects">
+<span>Explore Projects</span>
+<span class="material-symbols-outlined text-[18px]">arrow_downward</span>
+</a>
+<a class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-surface-container-lowest/75 border border-outline-variant text-on-surface text-label-lg font-label-lg hover:bg-surface-container-low transition-colors duration-200 active:scale-[0.98]" href="#connect">
+<span>Get in Touch</span>
+</a>
+</div>
+</div>
+<!-- Generous open space on the right for Living Contributions cursor interaction -->
+<div class="lg:col-span-5 hidden lg:flex flex-col items-end justify-end min-h-[280px] pointer-events-none">
+<div class="text-right space-y-1 opacity-75">
+<span class="text-label-sm font-label-sm text-on-surface-variant block">INTERACTIVE CANVAS</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant italic">Move cursor across the sky</span>
+</div>
+</div>
+</section>
+<!-- Project Showcase (#projects) -->
+<section class="py-16 md:py-24 border-t border-outline-variant/50" id="projects">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+<div>
+<span class="text-label-sm font-label-sm text-primary block mb-2">SELECTED WORK</span>
+<h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg-mobile md:font-headline-lg text-on-surface">Projects &amp; Experiments</h2>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant max-w-md">
+            Systems, developer tools, and applied machine learning built with a focus on clarity and utility.
+          </p>
+</div>
+<!-- Editorial Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- 1. KairoX (Large Featured Card) -->
+<article class="md:col-span-7 bg-surface-container-lowest/85 backdrop-blur-sm border border-outline-variant/70 rounded-xl p-6 md:p-8 flex flex-col justify-between hover:border-primary/50 transition-colors duration-200">
+<div>
+<div class="flex items-center justify-between gap-4 mb-4">
+<div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant text-label-sm font-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>Security &amp; AI</span>
+</div>
+<a class="inline-flex items-center gap-1 text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span>GitHub</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a>
+</div>
+<h3 class="text-headline-md font-headline-md text-on-surface mb-3">KairoX</h3>
+<p class="text-body-md font-body-md text-on-surface-variant mb-6">
+                AI-powered security analysis platform designed to inspect codebases, surface vulnerabilities, and provide actionable remediation insights with minimal friction.
+              </p>
+</div>
+<div class="flex flex-wrap gap-2 pt-4 border-t border-outline-variant/40">
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-sm font-label-sm">Python</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-sm font-label-sm">FastAPI</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-sm font-label-sm">LLM / RAG</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-sm font-label-sm">Static Analysis</span>
+</div>
+</article>
+<!-- 2. HandoffKit (Medium Card) -->
+<article class="md:col-span-5 bg-surface-container-lowest/85 backdrop-blur-sm border border-outline-variant/70 rounded-xl p-6 md:p-8 flex flex-col justify-between hover:border-primary/50 transition-colors duration-200">
+<div>
+<div class="flex items-center justify-between gap-4 mb-4">
+<div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container text-label-sm font-label-sm">
+<span>Browser Tooling</span>
+</div>
+<a class="inline-flex items-center gap-1 text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span>GitHub</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a>
+</div>
+<h3 class="text-headline-md font-headline-md text-on-surface mb-3">HandoffKit</h3>
+<p class="text-body-md font-body-md text-on-surface-variant mb-6">
+                Developer handoff Chrome extension that streamlines design-to-code inspection, token extraction, and component specification directly in the browser.
+              </p>
+</div>
+<div class="flex flex-wrap gap-2 pt-4 border-t border-outline-variant/40">
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-sm font-label-sm">TypeScript</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-sm font-label-sm">React</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-sm font-label-sm">Chrome APIs</span>
+</div>
+</article>
+<!-- 3. Vibe Agent (Medium Card) -->
+<article class="md:col-span-4 bg-surface-container-lowest/85 backdrop-blur-sm border border-outline-variant/70 rounded-xl p-6 md:p-8 flex flex-col justify-between hover:border-primary/50 transition-colors duration-200">
+<div>
+<div class="flex items-center justify-between gap-4 mb-4">
+<div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant text-label-sm font-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>AI Agent</span>
+</div>
+<a class="inline-flex items-center gap-1 text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span>GitHub</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface mb-3">Vibe Agent</h3>
+<p class="text-body-md font-body-md text-on-surface-variant mb-6">
+                Local-first AI developer agent built for privacy-preserving code assistance, context-aware terminal workflows, and rapid prototyping.
+              </p>
+</div>
+<div class="flex flex-wrap gap-2 pt-4 border-t border-outline-variant/40">
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-sm font-label-sm">Python</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-sm font-label-sm">Local LLMs</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-sm font-label-sm">CLI</span>
+</div>
+</article>
+<!-- 4. Altiora (Medium Card) -->
+<article class="md:col-span-4 bg-surface-container-lowest/85 backdrop-blur-sm border border-outline-variant/70 rounded-xl p-6 md:p-8 flex flex-col justify-between hover:border-primary/50 transition-colors duration-200">
+<div>
+<div class="flex items-center justify-between gap-4 mb-4">
+<div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container text-label-sm font-label-sm">
+<span>Full-Stack</span>
+</div>
+<a class="inline-flex items-center gap-1 text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span>GitHub</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface mb-3">Altiora</h3>
+<p class="text-body-md font-body-md text-on-surface-variant mb-6">
+                Restaurant ordering platform featuring real-time menu management, seamless table-side checkout, and a clean kitchen dispatch interface.
+              </p>
+</div>
+<div class="flex flex-wrap gap-2 pt-4 border-t border-outline-variant/40">
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-sm font-label-sm">React</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-sm font-label-sm">Node.js</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-sm font-label-sm">SQL</span>
+</div>
+</article>
+<!-- 5. Solar Panel Defect Forecaster (Medium Card) -->
+<article class="md:col-span-4 bg-surface-container-lowest/85 backdrop-blur-sm border border-outline-variant/70 rounded-xl p-6 md:p-8 flex flex-col justify-between hover:border-primary/50 transition-colors duration-200">
+<div>
+<div class="flex items-center justify-between gap-4 mb-4">
+<div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant text-label-sm font-label-sm">
+<span>Computer Vision</span>
+</div>
+<a class="inline-flex items-center gap-1 text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span>GitHub</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface mb-3">Solar Panel Defect Forecaster</h3>
+<p class="text-body-md font-body-md text-on-surface-variant mb-6">
+                Computer Vision and ML pipeline that detects micro-cracks, hotspots, and surface anomalies on photovoltaic arrays to forecast maintenance needs.
+              </p>
+</div>
+<div class="flex flex-wrap gap-2 pt-4 border-t border-outline-variant/40">
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-sm font-label-sm">Python</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-sm font-label-sm">Deep Learning</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-sm font-label-sm">OpenCV</span>
+</div>
+</article>
+</div>
+</section>
+<!-- Technical Skills & Currently Exploring (#research) -->
+<section class="py-16 md:py-24 border-t border-outline-variant/50" id="research">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Technical Skills Matrix -->
+<div class="lg:col-span-7 space-y-8">
+<div>
+<span class="text-label-sm font-label-sm text-primary block mb-2">CAPABILITIES</span>
+<h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg-mobile md:font-headline-lg text-on-surface">Technical Skills</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="bg-surface-container-lowest/80 border border-outline-variant/70 rounded-xl p-6">
+<h3 class="text-label-lg font-label-lg text-on-surface mb-3">Programming</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-md font-label-md">Python</span>
+<span class="px-3 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-md font-label-md">Java</span>
+<span class="px-3 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-md font-label-md">C</span>
+<span class="px-3 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-md font-label-md">SQL</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest/80 border border-outline-variant/70 rounded-xl p-6">
+<h3 class="text-label-lg font-label-lg text-on-surface mb-3">AI / ML</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-md font-label-md">Machine Learning</span>
+<span class="px-3 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-md font-label-md">Deep Learning</span>
+<span class="px-3 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-md font-label-md">RAG</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest/80 border border-outline-variant/70 rounded-xl p-6">
+<h3 class="text-label-lg font-label-lg text-on-surface mb-3">Development</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-md font-label-md">React</span>
+<span class="px-3 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-md font-label-md">TypeScript</span>
+<span class="px-3 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-md font-label-md">FastAPI</span>
+<span class="px-3 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-md font-label-md">Node.js</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest/80 border border-outline-variant/70 rounded-xl p-6">
+<h3 class="text-label-lg font-label-lg text-on-surface mb-3">Tools</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-md font-label-md">Git</span>
+<span class="px-3 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-md font-label-md">GitHub</span>
+<span class="px-3 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-md font-label-md">VS Code</span>
+<span class="px-3 py-1 rounded-lg bg-surface-container-low text-on-surface-variant text-label-md font-label-md">Docker</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Currently Exploring Editorial Note -->
+<div class="lg:col-span-5 flex flex-col justify-center">
+<div class="bg-surface-container-lowest/85 border border-outline-variant/70 rounded-xl p-8 space-y-5">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-fixed/30 text-on-primary-fixed-variant text-label-sm font-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>CURRENTLY EXPLORING</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-on-surface">
+                Research &amp; Ideas
+              </h3>
+<p class="text-body-lg font-body-lg text-on-surface-variant">
+                Building intelligent software. Exploring AI agents and cybersecurity. Learning and experimenting every day.
+              </p>
+</div>
+</div>
+</div>
+</section>
+<!-- GitHub Activity & Developer Philosophy (#about) -->
+<section class="py-16 md:py-24 border-t border-outline-variant/50" id="about">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- GitHub Activity Summary -->
+<div class="lg:col-span-7 bg-surface-container-lowest/85 border border-outline-variant/70 rounded-xl p-6 md:p-8 space-y-6">
+<div class="flex items-center justify-between">
+<div>
+<span class="text-label-sm font-label-sm text-primary block mb-1">TELEMETRY</span>
+<h2 class="text-headline-md font-headline-md text-on-surface">GitHub Activity</h2>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">terminal</span>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+<div class="p-4 rounded-lg bg-surface-container-low/70 border border-outline-variant/40">
+<span class="text-label-sm font-label-sm text-on-surface-variant block mb-1">TOTAL COMMITS</span>
+<span class="text-headline-sm font-headline-sm text-on-surface">{{TOTAL_COMMITS}}</span>
+</div>
+<div class="p-4 rounded-lg bg-surface-container-low/70 border border-outline-variant/40">
+<span class="text-label-sm font-label-sm text-on-surface-variant block mb-1">REPOSITORIES</span>
+<span class="text-headline-sm font-headline-sm text-on-surface">{{REPOS_COUNT}}</span>
+</div>
+<div class="p-4 rounded-lg bg-surface-container-low/70 border border-outline-variant/40">
+<span class="text-label-sm font-label-sm text-on-surface-variant block mb-1">CURRENT STREAK</span>
+<span class="text-headline-sm font-headline-sm text-on-surface">{{CURRENT_STREAK}}</span>
+</div>
+<div class="p-4 rounded-lg bg-surface-container-low/70 border border-outline-variant/40">
+<span class="text-label-sm font-label-sm text-on-surface-variant block mb-1">TOP LANGUAGE</span>
+<span class="text-headline-sm font-headline-sm text-on-surface">{{TOP_LANGUAGE}}</span>
+</div>
+</div>
+<!-- Subtle Contribution Strip -->
+<div class="pt-2">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant mb-2">
+<span>Recent Contribution Cadence</span>
+<span>Less — More</span>
+</div>
+<div aria-hidden="true" class="flex flex-wrap gap-1.5">
+<span class="w-2.5 h-2.5 rounded-[2px] bg-surface-container-high"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-primary-fixed"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-primary-fixed-dim"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-surface-container-high"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-primary"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-primary-fixed-dim"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-primary-fixed"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-primary-container"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-primary-fixed-dim"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-surface-container-high"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-primary"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-primary-fixed"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-primary-container"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-primary-fixed-dim"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-primary"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-primary-fixed"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-surface-container-high"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-primary-fixed-dim"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-primary-container"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-primary"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-primary-fixed"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-primary-fixed-dim"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-primary"></span>
+<span class="w-2.5 h-2.5 rounded-[2px] bg-primary-fixed"></span>
+</div>
+</div>
+</div>
+<!-- Developer Philosophy Quote -->
+<div class="lg:col-span-5 space-y-4 lg:pl-6">
+<span class="text-label-sm font-label-sm text-primary block">PHILOSOPHY</span>
+<blockquote class="text-headline-md font-body-lg italic text-on-surface leading-relaxed">
+              “Don’t just write code. Build things that solve real problems.”
+            </blockquote>
+</div>
+</div>
+</section>
+<!-- Contact Section (#connect) -->
+<section class="py-16 md:py-24 border-t border-outline-variant/50" id="connect">
+<div class="max-w-2xl space-y-6">
+<span class="text-label-sm font-label-sm text-primary block">CONNECT</span>
+<h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg-mobile md:font-headline-lg text-on-surface">
+            Let’s build something thoughtful.
+          </h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant">
+            Open to collaborating on AI systems, developer tools, and interesting software engineering problems.
+          </p>
+<div class="pt-2 flex flex-wrap items-center gap-4">
+<a class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-primary text-on-primary text-label-lg font-label-lg hover:bg-primary-container transition-colors duration-200 active:scale-[0.98]" href="mailto:garvit@example.com">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+<span>Email Me</span>
+</a>
+<a class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-surface-container-lowest/80 border border-outline-variant text-on-surface text-label-lg font-label-lg hover:bg-surface-container-low transition-colors duration-200 active:scale-[0.98]" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span>GitHub</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a>
+<a class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-surface-container-lowest/80 border border-outline-variant text-on-surface text-label-lg font-label-lg hover:bg-surface-container-low transition-colors duration-200 active:scale-[0.98]" href="https://linkedin.com" rel="noopener noreferrer" target="_blank">
+<span>LinkedIn</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface/90 border-t border-outline-variant mt-12">
+<div class="flex flex-col sm:flex-row justify-between items-center w-full max-w-7xl mx-auto px-8 py-8 gap-4">
+<p class="text-body-sm font-body-sm text-on-surface-variant">© 2025 Garvit Khandelwal</p>
+<div class="flex items-center gap-6">
+<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-on-surface transition-colors duration-200 active:scale-[0.98]" href="https://github.com" rel="noopener noreferrer" target="_blank">GitHub</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-on-surface transition-colors duration-200 active:scale-[0.98]" href="https://linkedin.com" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-on-surface transition-colors duration-200 active:scale-[0.98]" href="mailto:garvit@example.com">Email</a>
+</div>
+</div>
+</footer>
+</div>
+<!-- Living Contributions Canvas Script -->
+<script>
+    (function () {
+      const canvas = document.getElementById('living-contributions');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      const CELL_SIZE = 14;
+      const GAP = 3;
+      const STEP = CELL_SIZE + GAP;
+      const GREENS = ['#bbf7d0', '#86efac', '#4ade80', '#22c55e', '#15803d'];
+      const FADE_DURATION_MIN = 3500;
+      const FADE_DURATION_MAX = 5000;
+
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const isTouchDevice = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+
+      let width = 0;
+      let height = 0;
+      const activeCells = new Map();
+
+      function resize() {
+        const dpr = window.devicePixelRatio || 1;
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = width * dpr;
+        canvas.height = height * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        if (prefersReducedMotion || isTouchDevice) {
+          drawStaticCluster();
+        }
+      }
+
+      function drawStaticCluster() {
+        ctx.clearRect(0, 0, width, height);
+        const startX = Math.floor((width * 0.62) / STEP) * STEP;
+        const startY = Math.floor((height * 0.22) / STEP) * STEP;
+        const pattern = [
+          [0, 1, 2, 1, 0],
+          [1, 3, 4, 2, 1],
+          [2, 4, 3, 4, 2],
+          [0, 2, 1, 3, 0],
+          [1, 0, 2, 1, 1]
+        ];
+
+        for (let r = 0; r < pattern.length; r++) {
+          for (let c = 0; c < pattern[r].length; c++) {
+            const level = pattern[r][c];
+            if (level > 0) {
+              ctx.globalAlpha = 0.55;
+              ctx.fillStyle = GREENS[level];
+              ctx.beginPath();
+              ctx.roundRect(startX + c * STEP, startY + r * STEP, CELL_SIZE, CELL_SIZE, 2);
+              ctx.fill();
+            }
+          }
+        }
+        ctx.globalAlpha = 1;
+      }
+
+      function activateCell(col, row, intensityBoost = 0) {
+        const key = `${col},${row}`;
+        const now = performance.now();
+        const colorIndex = Math.min(
+          GREENS.length - 1,
+          Math.floor(Math.random() * 3) + intensityBoost
+        );
+        const duration = FADE_DURATION_MIN + Math.random() * (FADE_DURATION_MAX - FADE_DURATION_MIN);
+
+        activeCells.set(key, {
+          x: col * STEP,
+          y: row * STEP,
+          color: GREENS[colorIndex],
+          born: now,
+          duration: duration,
+          maxAlpha: 0.45 + Math.random() * 0.4
+        });
+      }
+
+      function handleMouseMove(e) {
+        const col = Math.floor(e.clientX / STEP);
+        const row = Math.floor(e.clientY / STEP);
+
+        activateCell(col, row, 2);
+
+        for (let dx = -1; dx <= 1; dx++) {
+          for (let dy = -1; dy <= 1; dy++) {
+            if (dx === 0 && dy === 0) continue;
+            if (Math.random() > 0.45) {
+              activateCell(col + dx, row + dy, 0);
+            }
+          }
+        }
+      }
+
+      function render(now) {
+        ctx.clearRect(0, 0, width, height);
+
+        for (const [key, cell] of activeCells.entries()) {
+          const elapsed = now - cell.born;
+          if (elapsed >= cell.duration) {
+            activeCells.delete(key);
+            continue;
+          }
+
+          const progress = elapsed / cell.duration;
+          const alpha = cell.maxAlpha * (1 - Math.pow(progress, 1.5));
+
+          ctx.globalAlpha = Math.max(0, alpha);
+          ctx.fillStyle = cell.color;
+          ctx.beginPath();
+          ctx.roundRect(cell.x, cell.y, CELL_SIZE, CELL_SIZE, 2);
+          ctx.fill();
+        }
+
+        ctx.globalAlpha = 1;
+        requestAnimationFrame(render);
+      }
+
+      window.addEventListener('resize', resize);
+      resize();
+
+      if (!prefersReducedMotion && !isTouchDevice) {
+        window.addEventListener('mousemove', handleMouseMove, { passive: true });
+        requestAnimationFrame(render);
+      }
+    })();
+  </script>
+</body></html>
